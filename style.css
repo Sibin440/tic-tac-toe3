@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #737373 0%, #1e1e1e 100%);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: #2b2b2b;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 5px;
+}
+
+.tagline {
+  color: #aaa;
+  margin-bottom: 20px;
+}
+
+.mode-selector {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.mode-selector button {
+  padding: 8px 15px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #3b3b3b;
+  color: #fff;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.mode-selector button.active {
+  background: #ff4d4d;
+}
+
+.scoreboard {
+  margin-bottom: 20px;
+}
+
+.turn {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.scores span {
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+  background: #3b3b3b;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.cell:hover {
+  background: #505050;
+  transform: scale(1.05);
+}
+
+.cell.x {
+  color: #ff4d4d;
+}
+
+.cell.o {
+  color: #4da6ff;
+}
+
+#game-status {
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+.controls button {
+  padding: 10px 20px;
+  margin: 0 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+#newGameBtn {
+  background: #ff4d4d;
+  color: #fff;
+}
+
+#newGameBtn:hover {
+  background: #e60000;
+}
+
+#resetScoreBtn {
+  background: #3b3b3b;
+  color: #fff;
+}
+
+#resetScoreBtn:hover {
+  background: #666;
+}
+
+.winning {
+  animation: pulse 1s infinite alternate;
+}
+
+@keyframes pulse {
+  from { background: #28a745; }
+  to { background: #45c763; }
+}
